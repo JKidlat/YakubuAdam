@@ -68,29 +68,6 @@ YakubuAdam/
 │
 └── images/             # Visual assets, logos of universities/institutions, and profile pictures
 ```
-
----
-
-## 🚀 How to Run Locally
-
-Since this is a lightweight, frontend-only website, you don't need any complex installation steps or server configurations:
-
-1. **Clone the Repository**:
-   ```bash
-   git clone https://github.com/JKidlat/YakubuAdam.git
-   ```
-2. **Navigate to the Directory**:
-   ```bash
-   cd YakubuAdam
-   ```
-3. **Launch the Site**:
-   * **Simple**: Double-click `index.html` to open the site directly in your web browser.
-   * **Recommended**: Open the project folder in [Visual Studio Code](https://code.visualstudio.com/) and run it using the **Live Server** extension to ensure smooth routing and video loading. Alternatively, spin up a simple python server in your terminal:
-     ```bash
-     python -m http.server 8000
-     ```
-     Then open `http://localhost:8000` in your browser.
-
 ---
 
 ## 📬 Contact & Collaborations

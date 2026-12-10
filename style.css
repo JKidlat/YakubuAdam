@@ -224,13 +224,16 @@ nav {
 }
 
 .btn {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
     padding: 1rem 2.5rem;
     background: var(--primary-gold);
     color: var(--white);
     border-radius: 50px;
     font-weight: 600;
-    border: none;
+    border: 2px solid transparent;
     cursor: pointer;
     transition: var(--transition-smooth);
     box-shadow: 0 4px 15px rgba(230, 165, 32, 0.3);
@@ -238,8 +241,40 @@ nav {
 
 .btn:hover {
     background: var(--dark-brown);
+    color: var(--white);
     transform: translateY(-3px);
     box-shadow: 0 8px 25px rgba(122, 74, 0, 0.2);
+}
+
+.hero-btns {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--dark-brown);
+    box-shadow: none;
+    border: 2px solid var(--primary-gold);
+}
+
+.btn-outline:hover {
+    background: var(--primary-gold);
+    color: var(--white);
+    border-color: var(--primary-gold);
+}
+
+.btn-cv {
+    background: var(--soft-gold);
+    color: var(--dark-brown);
+    box-shadow: 0 4px 15px rgba(122, 74, 0, 0.12);
+}
+
+.btn-cv:hover {
+    background: var(--dark-brown);
+    color: var(--white);
 }
 
 /* =========================================
@@ -1096,6 +1131,10 @@ footer {
     
     .hero-text {
         margin: 0 auto 2.5rem;
+    }
+
+    .hero-btns {
+        justify-content: center;
     }
     
     .about-grid, .contact-container, .articles-showcase {
